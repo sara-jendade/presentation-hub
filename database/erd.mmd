@@ -1,0 +1,39 @@
+
+erDiagram
+    FORMATEURS ||--o{ SUJETS : propose
+    APPRENANTS ||--o{ PRESENTATIONS : effectue
+    SUJETS ||--o{ PRESENTATIONS : concerne
+
+    FORMATEURS {
+        INT id PK
+        VARCHAR nom
+        VARCHAR prenom
+        VARCHAR email UK
+    }
+
+    SUJETS {
+        INT id PK
+        VARCHAR titre
+        VARCHAR categorie
+        INT difficulte
+        TEXT description
+        DATE date_creation
+        INT formateur_id FK
+    }
+
+    APPRENANTS {
+        INT id PK
+        VARCHAR nom
+        VARCHAR prenom
+        VARCHAR email UK
+        VARCHAR classe
+    }
+
+    PRESENTATIONS {
+        INT id PK
+        INT apprenant_id FK
+        INT sujet_id FK
+        DATE date_presentation
+        DECIMAL note
+        TEXT feedback
+    }
