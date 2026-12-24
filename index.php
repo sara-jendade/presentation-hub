@@ -7,20 +7,20 @@
     <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<!-- Barre de navigation -->
+
 <header class="topbar">
     <div class="topbar-inner">
         <a class="brand" href="index.html">Veille<span>Hub</span></a>
         <nav class="nav">
-            <a href="index.html">Statistiques</a>
-            <a href="sujets/index.html">Sujets</a>
-            <a href="apprenants/index.html">Apprenants</a>
-            <a href="presentations/index.html">Présentations</a>
+            <a href="index.php">Statistiques</a>
+            <a href="sujets/index.php">Sujets</a>
+            <a href="apprenants/index.php">Apprenants</a>
+            <a href="presentations/index.php">Présentations</a>
         </nav>
     </div>
 </header>
 <main class="container">
-<!-- Titre de la page -->
+
 <div class="page-head">
     <div>
         <h1>Statistiques</h1>
@@ -28,7 +28,7 @@
     </div>
 </div>
 
-<!-- Chiffres clés -->
+
 <section class="kpis">
     <div class="kpi">
         <div class="kpi-value">18</div>
@@ -48,7 +48,7 @@
     </div>
 </section>
 
-<!-- Statistiques détaillées -->
+
 <div class="grid-2">
     <section class="card">
         <h2>Note moyenne par sujet</h2>
@@ -95,7 +95,7 @@
 </div>
 
 </main>
-<!-- Pied de page -->
+
 <footer class="footer">VeilleHub · gestion des veilles de la classe</footer>
 </body>
 </html>
