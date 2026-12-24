@@ -1,5 +1,16 @@
 USE veillehub;
 
+
+
+-- Données déjà insérées dans la base de données.
+-- Ne pas réexécuter les anciens INSERT pour éviter les doublons.
+
+-- Formateurs : IDs 56 à 59
+-- Apprenants : IDs 1 à 12
+-- Sujets : IDs 41 à 50
+-- Présentations : 15 enregistrements
+
+
 INSERT INTO formateurs (nom, prenom, email) VALUES
 ('abid', 'abdeladim', 'abidabdeladim@gmail.com'),
 ('achraf', 'chaoub', 'achrafchaoub@gmail.com'),
@@ -10,7 +21,7 @@ INSERT INTO formateurs (nom, prenom, email) VALUES
 
 
 INSERT INTO apprenants (nom, prenom, email, classe) VALUES
-('Jendade', 'Sara', 'sjendade@gmail.com', 'A1'),
+('Jendade', 'Sara', 'sjendade@gmail.com', 'A2'),
 ('saad', 'jdia', 'sjdia@gmail.com', 'A1'),
 ('aiman', 'rochd', 'arochd@gmail.com', 'A1'),
 ('mohamed', 'zoubir', 'mzoubir@gmail.com', 'A1'),
